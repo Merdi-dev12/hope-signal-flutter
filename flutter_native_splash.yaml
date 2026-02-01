@@ -1,0 +1,6 @@
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/hope-signal-512.png
+  android_12:
+    image: assets/images/hope-signal-512.png
+    color: "#ffffff"
